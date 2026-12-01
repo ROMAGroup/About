@@ -1,0 +1,36 @@
+# ROMA: context for AI agents
+
+Read this before working in any ROMA repo. Keep this file to one page.
+
+## What ROMA is
+ROMA is a small indie video game studio based in Texas. The team is unpaid and
+the game is at the idea stage. We are building our own game engine.
+Details: [company.md](company.md), [game.md](game.md).
+
+## Current priorities (in order)
+<!-- TODO(Pranav): rank what matters most right now. Agents use this to decide
+     what is worth doing. Example:
+1. Lock the game concept.
+2. Minimum engine features needed for a first playable prototype.
+3. Everything else (tooling, dashboards) only when it unblocks 1 or 2. -->
+1. TODO
+2. TODO
+3. TODO
+
+## Hard rules
+- Do not add scope that no listed priority needs. If unsure, ask.
+- Coding and design standards live in the DevelopmentHandbook repo, not here.
+- Record big decisions in [decisions.md](decisions.md), not in code comments.
+<!-- TODO(Pranav): add any other non-negotiables. -->
+
+## Where things are
+- [repos.md](repos.md): what each ROMA repo is for
+- [team.md](team.md): who does what, who decides
+- [decisions.md](decisions.md): major decisions and their reasons
+
+## Glossary
+<!-- Move to glossary.md once this passes ~10 terms. -->
+| Term | Meaning |
+|------|---------|
+| ROMA | The studio (GitHub org: ROMAGroup) |
+| TODO | TODO |

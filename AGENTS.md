@@ -26,6 +26,11 @@ Details: [company.md](company.md), [game.md](game.md).
   (passwords, keys, tokens) or server details (addresses, hosting config).
   These live outside GitHub. Cloning a repo gives you code only, so don't
   expect real data in it; use sample data for tests. All repos are public.
+- Merging pull requests, in every ROMA repo:
+  1. Before merging, review the branch's changes and the current `main`.
+     Fix any conflicts, failing checks or other problems first.
+  2. Always use "Squash and merge". Never a regular merge or a rebase merge.
+  3. Delete the feature branch after it merges.
 <!-- TODO(Pranav): add any other non-negotiables. -->
 
 ## Where things are

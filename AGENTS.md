@@ -37,6 +37,7 @@ Details: [company.md](company.md), [game.md](game.md).
 - [repos.md](repos.md): what each ROMA repo is for
 - [working-across-repos.md](working-across-repos.md): rules for cross-repo and parallel work
 - [team.md](team.md): who does what, who decides
+- [org-model.md](org-model.md): what person, team, role, permission, repo and project mean, and how they connect
 - [decisions.md](decisions.md): major decisions and their reasons
 
 ## Glossary

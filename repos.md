@@ -7,7 +7,7 @@ How agents work across them: [working-across-repos.md](working-across-repos.md).
 |------|-----------------|--------|
 | [About](https://github.com/ROMAGroup/About) | What ROMA is. Source of truth for people and agents. | Started |
 | [DevelopmentHandbook](https://github.com/ROMAGroup/DevelopmentHandbook) | How we build: shared coding and design standards. | Agent files and skeleton in review ([PR #1](https://github.com/ROMAGroup/DevelopmentHandbook/pull/1)) |
-| [Dashboard](https://github.com/ROMAGroup/Dashboard) | Studio-wide app: people enter data, and everyone sees all of it combined in one view. | Empty |
+| [Dashboard](https://github.com/ROMAGroup/Dashboard) | Internal studio app (ours only): people enter data, and everyone sees all of it combined in one view. The repo holds the app and its server code; the live server, its data and its config run elsewhere and are never in the repo. | Empty |
 | [AgentEvals](https://github.com/ROMAGroup/AgentEvals) | Measures how well AI agents make games; catches regressions. | Working first version, no real results yet |
 | [DevelopmentPlatform](https://github.com/ROMAGroup/DevelopmentPlatform) | TODO(Pranav): one line on what this is. | Empty |
 | [SourceControl](https://github.com/ROMAGroup/SourceControl) | Our own version control system. Proprietary. | License set, no code yet |

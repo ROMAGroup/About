@@ -8,6 +8,9 @@ Repo list: [repos.md](repos.md).
 - Never import another repo's source code or reach into its files.
 - To test against another repo's output, keep a small sample of that output
   in your own repo (for example `tests/fixtures/`).
+- Code lives in the repo; live data, secrets and server details never do.
+  Read them from config or environment variables at runtime, and keep only
+  fake sample data in the repo.
 
 ## 2. Repos talk only through interfaces
 An interface is anything one repo produces that another reads: a file format,

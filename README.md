@@ -8,6 +8,7 @@ source of truth for what ROMA is, for both people and AI agents.
 - [game.md](game.md): the game
 - [team.md](team.md): people and roles
 - [repos.md](repos.md): what each repo is for
+- [org-model.md](org-model.md): people, teams, roles, permissions, repos and projects
 - [working-across-repos.md](working-across-repos.md): how repos work together
 - [decisions.md](decisions.md): major decisions and why
 

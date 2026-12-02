@@ -1,0 +1,63 @@
+# Org model
+
+What ROMA's systems mean by person, agent, team, role, permission, repository,
+project and visibility, how they connect, and which repo holds each today.
+Every ROMA repo that stores or shows these uses these names and meanings.
+How to code them: the Handbook's
+[data-models.md](https://github.com/ROMAGroup/DevelopmentHandbook/blob/main/standards/data-models.md).
+
+## How they connect
+```
+ROMA (one organization, not modelled in code)
+ ├─ Person ── has one Role ── Role grants Permissions
+ │    └─ belongs to Teams (as lead or member)
+ ├─ Agent ── acts for one Person, runs one model
+ ├─ Team ── groups People; can own private entries and Projects
+ └─ Repository ── tracked by a Project (Dashboard software health)
+       └─ Commits, CI runs, changes and reviews
+```
+
+## Entities
+| Entity | What it is | Must have | Lives in today |
+|--------|-----------|-----------|----------------|
+| **Person** | A human at ROMA. | System id, display name, active or deactivated. Optional GitHub login. | Dashboard `users` |
+| **Agent** | An AI agent doing work. Never a Person and never shares a Person's permissions by default. | Exact model id, the Person who started it. | AgentEvals results (`--model`, `--run-by`); planned in SourceControl ([BUILD.md](https://github.com/ROMAGroup/SourceControl/blob/main/BUILD.md) §9, §10) |
+| **Team** | A group of People. Kind is `team`, `role` (a job group, for example "Artists") or `project`. | Name, kind, members each `lead` or `member`. | Dashboard `teams`, `team_members` |
+| **Role** | A named set of Permissions given to a Person. Built in: `admin` (everything), `member`, `viewer`; admins add more. Not the same as a Team of kind `role`. | Key, name, permission list. | Dashboard `roles`; planned in SourceControl (BUILD.md §10) |
+| **Permission** | One thing a Role allows, as a key `<area>.<action>`, for example `entries.edit`. Each system owns its own list; keys mean nothing outside it. | Key, label, what it allows. | Dashboard `auth::PERMISSIONS`; planned in SourceControl |
+| **Repository** | Where code lives. Today `github.com/ROMAGroup/<Name>`; see [repos.md](repos.md). | Name, owner (see repos.md). | GitHub; later SourceControl |
+| **Project** | A piece of software whose health is tracked, linked to one Repository. | Slug, name, repository, visibility, optional owning Team. | Dashboard `projects` |
+| **Commit, CI run** | What a Project's checks reported for one commit. | Commit id, check, conclusion, time. | Dashboard `commits`, `runs` |
+| **Change, review** | A proposed change and who approved it. GitHub pull requests today. | Author (Person or Agent), reviewers, state. | GitHub; planned in SourceControl (BUILD.md §6) |
+
+## Visibility
+One closed set for records people read. Each record type allows the subset
+that makes sense for it.
+
+| Value | Who sees it | Used by |
+|-------|-------------|---------|
+| `public` | Anyone, signed in or not. | Dashboard projects |
+| `studio` | Every signed-in Person. | Dashboard entries, projects |
+| `team` | Members of the owning Team, plus anyone with a "see every team" permission. | Dashboard entries, projects |
+
+SourceControl's `public` / `private` / `never` file policy is a different
+thing: it decides what is encrypted, not who can view a record. Don't map one
+onto the other.
+
+## Rules
+- Use these names in docs, UI and code. Don't add synonyms such as
+  "developer" or "member" for Person. Code may say `user` for a Person who
+  can sign in.
+- Check Permissions, never Role names or Team kinds.
+- Agents get their own permissions, separate from the Person who started them.
+- No repo exchanges org data with another today, so there is no
+  `INTERFACES.md` entry for it. When a second repo needs it, the repo that
+  holds the people directory writes one, using these names (rules:
+  [working-across-repos.md](working-across-repos.md)).
+- Changing a meaning here needs a PR to this file first, then the repos.
+
+## Decided by Pranav
+- TODO(Pranav): the key that names a Person across repos. Default: GitHub
+  login. Emails stay inside the system that holds them.
+- TODO(Pranav): which repo holds the studio's people directory. Default:
+  Dashboard.

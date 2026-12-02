@@ -1,24 +1,33 @@
 # Repos
 
-| Repo | Purpose | Status | Owner |
-|------|---------|--------|-------|
-| [About](https://github.com/ROMAGroup/About) | Org context for people and agents (this repo) | Started | TODO |
-| [DevelopmentHandbook](https://github.com/ROMAGroup/DevelopmentHandbook) | Shared design and development standards | Agent files and handbook skeleton in review ([PR #1](https://github.com/ROMAGroup/DevelopmentHandbook/pull/1)) | TODO |
-| [Dashboard](https://github.com/ROMAGroup/Dashboard) | Central hub for org visibility and management | Empty | TODO |
-| [AgentEvals](https://github.com/ROMAGroup/AgentEvals) | Benchmarks for how well AI agents make video games, and regression checks | Working first version: harness for Claude Code, Codex CLI and Gemini CLI, three Rust evals; no real results yet | TODO |
-| [DevelopmentPlatform](https://github.com/ROMAGroup/DevelopmentPlatform) | TODO: no description yet | Empty | TODO |
-| [SourceControl](https://github.com/ROMAGroup/SourceControl) | Custom version control system (proprietary, all rights reserved) | License set, no code yet | TODO |
-| [Website](https://github.com/ROMAGroup/Website) | TODO(Pranav): what is this site for? | Empty | TODO |
+Seven repos. Each one is a standalone project with one job.
+How agents work across them: [working-across-repos.md](working-across-repos.md).
+
+| Repo | Purpose (short) | Status |
+|------|-----------------|--------|
+| [About](https://github.com/ROMAGroup/About) | What ROMA is. Source of truth for people and agents. | Started |
+| [DevelopmentHandbook](https://github.com/ROMAGroup/DevelopmentHandbook) | How we build: shared coding and design standards. | Agent files and skeleton in review ([PR #1](https://github.com/ROMAGroup/DevelopmentHandbook/pull/1)) |
+| [Dashboard](https://github.com/ROMAGroup/Dashboard) | One place to see the state of the org and its work. | Empty |
+| [AgentEvals](https://github.com/ROMAGroup/AgentEvals) | Measures how well AI agents make games; catches regressions. | Working first version, no real results yet |
+| [DevelopmentPlatform](https://github.com/ROMAGroup/DevelopmentPlatform) | TODO(Pranav): one line on what this is. | Empty |
+| [SourceControl](https://github.com/ROMAGroup/SourceControl) | Our own version control system. Proprietary. | License set, no code yet |
+| [Website](https://github.com/ROMAGroup/Website) | TODO(Pranav): one line on what this site is for. | Empty |
 
 The game engine and game repos do not exist yet.
 
-## Linking other repos to this one
-Each repo should have its own short `AGENTS.md` that says what that repo does
-and points here, plus a `CLAUDE.md` containing `@AGENTS.md`:
+## Who owns what
+<!-- TODO(Pranav): name an owner per repo. The owner approves breaking changes
+     to that repo's interfaces (see working-across-repos.md). -->
+Until owners are set, Pranav owns every repo.
+
+## Linking a repo to About
+Each repo has its own short `AGENTS.md` that says what it does and points
+here, plus a `CLAUDE.md` containing `@AGENTS.md`:
 
 ```markdown
 # <Repo name>
 <One paragraph: what this repo does.>
 
 Org context: read https://github.com/ROMAGroup/About/blob/main/AGENTS.md first.
+Cross-repo rules: https://github.com/ROMAGroup/About/blob/main/working-across-repos.md
 ```

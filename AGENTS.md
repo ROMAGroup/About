@@ -21,10 +21,12 @@ Details: [company.md](company.md), [game.md](game.md).
 - Do not add scope that no listed priority needs. If unsure, ask.
 - Coding and design standards live in the DevelopmentHandbook repo, not here.
 - Record big decisions in [decisions.md](decisions.md), not in code comments.
+- Work touching more than one repo follows [working-across-repos.md](working-across-repos.md).
 <!-- TODO(Pranav): add any other non-negotiables. -->
 
 ## Where things are
 - [repos.md](repos.md): what each ROMA repo is for
+- [working-across-repos.md](working-across-repos.md): rules for cross-repo and parallel work
 - [team.md](team.md): who does what, who decides
 - [decisions.md](decisions.md): major decisions and their reasons
 

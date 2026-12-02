@@ -21,10 +21,16 @@ Details: [company.md](company.md), [game.md](game.md).
 - Do not add scope that no listed priority needs. If unsure, ask.
 - Coding and design standards live in the DevelopmentHandbook repo, not here.
 - Record big decisions in [decisions.md](decisions.md), not in code comments.
+- Work touching more than one repo follows [working-across-repos.md](working-across-repos.md).
+- Repos hold code, never live data. Never commit real studio data, secrets
+  (passwords, keys, tokens) or server details (addresses, hosting config).
+  These live outside GitHub. Cloning a repo gives you code only, so don't
+  expect real data in it; use sample data for tests. All repos are public.
 <!-- TODO(Pranav): add any other non-negotiables. -->
 
 ## Where things are
 - [repos.md](repos.md): what each ROMA repo is for
+- [working-across-repos.md](working-across-repos.md): rules for cross-repo and parallel work
 - [team.md](team.md): who does what, who decides
 - [decisions.md](decisions.md): major decisions and their reasons
 

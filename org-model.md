@@ -20,7 +20,7 @@ ROMA (one organization, not modelled in code)
 ## Entities
 | Entity | What it is | Must have | Lives in today |
 |--------|-----------|-----------|----------------|
-| **Person** | A human at ROMA. | System id, display name, active or deactivated. Optional GitHub login. | Dashboard `users` |
+| **Person** | A human at ROMA. | System id, display name, active or deactivated, GitHub login (the cross-repo key; Dashboard doesn't store it yet). | Dashboard `users` |
 | **Agent** | An AI agent doing work. Never a Person and never shares a Person's permissions by default. | Exact model id, the Person who started it. | AgentEvals results (`--model`, `--run-by`); planned in SourceControl ([BUILD.md](https://github.com/ROMAGroup/SourceControl/blob/main/BUILD.md) §9, §10) |
 | **Team** | A group of People. Kind is `team`, `role` (a job group, for example "Artists") or `project`. | Name, kind, members each `lead` or `member`. | Dashboard `teams`, `team_members` |
 | **Role** | A named set of Permissions given to a Person. Built in: `admin` (everything), `member`, `viewer`; admins add more. Not the same as a Team of kind `role`. | Key, name, permission list. | Dashboard `roles`; planned in SourceControl (BUILD.md §10) |
@@ -48,16 +48,13 @@ onto the other.
 - Use these names in docs, UI and code. Don't add synonyms such as
   "developer" or "member" for Person. Code may say `user` for a Person who
   can sign in.
+- A Person is named across repos by their GitHub login. Emails stay inside
+  the system that holds them. (Pranav, 2026-12-02)
+- Dashboard holds the studio's people directory. (Pranav, 2026-12-02)
 - Check Permissions, never Role names or Team kinds.
 - Agents get their own permissions, separate from the Person who started them.
 - No repo exchanges org data with another today, so there is no
-  `INTERFACES.md` entry for it. When a second repo needs it, the repo that
-  holds the people directory writes one, using these names (rules:
+  `INTERFACES.md` entry for it. When a second repo needs it, Dashboard
+  writes one, keyed by GitHub login, using these names (rules:
   [working-across-repos.md](working-across-repos.md)).
 - Changing a meaning here needs a PR to this file first, then the repos.
-
-## Decided by Pranav
-- TODO(Pranav): the key that names a Person across repos. Default: GitHub
-  login. Emails stay inside the system that holds them.
-- TODO(Pranav): which repo holds the studio's people directory. Default:
-  Dashboard.

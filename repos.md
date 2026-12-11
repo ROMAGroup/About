@@ -6,11 +6,11 @@ How agents work across them: [working-across-repos.md](working-across-repos.md).
 | Repo | Purpose (short) | Status |
 |------|-----------------|--------|
 | [About](https://github.com/ROMAGroup/About) | What ROMA is. Source of truth for people and agents. | Started |
-| [DevelopmentHandbook](https://github.com/ROMAGroup/DevelopmentHandbook) | How we build: shared coding and design standards. | Agent files and skeleton in review ([PR #1](https://github.com/ROMAGroup/DevelopmentHandbook/pull/1)) |
-| [Dashboard](https://github.com/ROMAGroup/Dashboard) | Internal studio app (ours only): people enter data, and everyone sees all of it combined in one view. The repo holds the app and its server code; the live server, its data and its config run elsewhere and are never in the repo. | Empty |
+| [DevelopmentHandbook](https://github.com/ROMAGroup/DevelopmentHandbook) | How we build: shared coding and design standards. | Standards, templates and the shared repo-standard check |
+| [Dashboard](https://github.com/ROMAGroup/Dashboard) | Internal studio app (ours only): people enter data, and everyone sees all of it combined in one view. The repo holds the app and its server code; the live server, its data and its config run elsewhere and are never in the repo. | Working app: web + server, CI and release builds |
 | [AgentEvals](https://github.com/ROMAGroup/AgentEvals) | Measures how well AI agents make games; catches regressions. | Working first version, no real results yet |
 | [DevelopmentPlatform](https://github.com/ROMAGroup/DevelopmentPlatform) | TODO(Pranav): one line on what this is. | Empty |
-| [SourceControl](https://github.com/ROMAGroup/SourceControl) | Our own version control system. Proprietary. | License set, no code yet |
+| [SourceControl](https://github.com/ROMAGroup/SourceControl) | Our own version control system. Proprietary. | First version in Rust, with CI, security audit and red-team tests |
 | [Website](https://github.com/ROMAGroup/Website) | TODO(Pranav): one line on what this site is for. | Empty |
 
 The game engine and game repos do not exist yet.

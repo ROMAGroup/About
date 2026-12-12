@@ -10,7 +10,7 @@ Newest first.
   the games. See [company.md](company.md).
 - Alternatives considered: start a game on existing tools and build the
   system as needs appear.
-- Revisit when: TODO(Pranav)
+- Revisit when: TODO(lead)
 
 ## Speed budgets for checks and agent instructions
 - Date: 2026-12-12
@@ -30,7 +30,7 @@ Newest first.
 
 ## Agents self-merge their own PRs in every repo
 - Date: 2026-12-12
-- Why: waiting on Pranav to confirm each merge stalled the work. Agents
+- Why: waiting on the studio lead to confirm each merge stalled the work. Agents
   self-review against `main`, squash-merge once CI is green and delete the
   branch, with no human review. Rule in [AGENTS.md](AGENTS.md); it replaces
   "merge only when asked" in the handbook and in each repo.
@@ -48,7 +48,7 @@ Newest first.
 
 ## Build our own version control (SourceControl)
 - Date: TODO
-- Why (Pranav, 2026-12-12: "read its AGENTS.md"): built for AI agents first,
+- Why (studio lead, 2026-12-12: "read its AGENTS.md"): built for AI agents first,
   with many agents and people working in one repository at once; public
   repositories can hold private work, encrypted before it leaves the machine;
   every change records the person, agent and model; business controls and
@@ -62,12 +62,12 @@ Newest first.
 ## Build a custom engine instead of Unity or Unreal
 - Date: TODO
 - Why: ROMA wants the best engine there is. Unity, Unreal 5 and Godot are
-  too limiting for that; we want a revolutionary engine. (Pranav, 2026-12-12)
+  too limiting for that; we want a revolutionary engine. (Studio lead, 2026-12-12)
 - Alternatives considered: Unity, Unreal, Godot
 - Revisit when: TODO
 
 ## Decision rules
-<!-- TODO(Pranav): how decisions get made. Example:
+<!-- TODO(lead): how decisions get made. Example:
 - Reversible decisions: the owner decides, no meeting.
 - Hard-to-reverse decisions: written here first, approved by <who>. -->
 - TODO

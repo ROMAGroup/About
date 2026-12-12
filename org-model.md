@@ -49,8 +49,8 @@ onto the other.
   "developer" or "member" for Person. Code may say `user` for a Person who
   can sign in.
 - A Person is named across repos by their GitHub login. Emails stay inside
-  the system that holds them. (Pranav, 2026-12-02)
-- Dashboard holds the studio's people directory. (Pranav, 2026-12-02)
+  the system that holds them. (Studio lead, 2026-12-02)
+- Dashboard holds the studio's people directory. (Studio lead, 2026-12-02)
 - Check Permissions, never Role names or Team kinds.
 - Agents get their own permissions, separate from the Person who started them.
 - No repo exchanges org data with another today, so there is no

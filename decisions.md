@@ -3,6 +3,19 @@
 Each big decision gets an entry: what, why, and when to revisit it.
 Newest first.
 
+## Large PRs wait for an independent AI review before merge
+- Date: 2026-12-12
+- What: a PR of 300+ changed lines merges only after an independent AI
+  reviewer session passes its head commit (the `review-gate` check in every
+  repo). Smaller PRs self-merge as before. All review is by AI agents; no
+  human review or GitHub approval is required.
+- Why: independent review of 28 merged agent PRs found a defect in 15; at
+  300+ lines 12 of 17, under 300 lines 3 of 11. CI green caught almost none.
+- Alternatives considered: review every PR (slower, and small PRs did far
+  better); keep self-merge for all (half of large PRs land broken).
+- Revisit when: 50 more PRs are reviewed, or the gate keeps PRs waiting
+  more than a day.
+
 ## First game: Driftlight, a practice game with its own small engine
 - Date: 2026-12-12
 - What: start ROMA's first game repo now, before the system is finished.

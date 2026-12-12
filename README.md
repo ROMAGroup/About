@@ -1,6 +1,6 @@
 # About ROMA
 
-ROMA is an indie video game studio based in Texas. This repo is the single
+ROMA is a game development studio based in Texas. This repo is the single
 source of truth for what ROMA is, for both people and AI agents.
 
 - [AGENTS.md](AGENTS.md): start here (one-page summary)

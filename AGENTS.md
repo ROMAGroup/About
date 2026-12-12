@@ -3,8 +3,9 @@
 Read this before working in any ROMA repo. Keep this file to one page.
 
 ## What ROMA is
-ROMA is a small indie video game studio based in Texas. The team is unpaid and
-the game is at the idea stage. We are building our own game engine.
+ROMA is an extremely high quality game development studio based in Texas.
+The team is unpaid. We are building our own game development system first
+(only for ROMA), then games with it, up to the largest size. No game work yet.
 Details: [company.md](company.md), [game.md](game.md).
 
 ## Current priorities (in order)
@@ -16,6 +17,8 @@ Details: [company.md](company.md), [game.md](game.md).
 1. TODO
 2. TODO
 3. TODO
+
+Not a priority now: the Website.
 
 ## Hard rules
 - Do not add scope that no listed priority needs. If unsure, ask.

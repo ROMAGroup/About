@@ -3,6 +3,15 @@
 Each big decision gets an entry: what, why, and when to revisit it.
 Newest first.
 
+## Build the game development system before the games
+- Date: 2026-12-12 (recorded)
+- Why: to make extremely high quality games, up to the largest size, ROMA
+  needs its own tools to develop the engine, run the studio and then make
+  the games. See [company.md](company.md).
+- Alternatives considered: start a game on existing tools and build the
+  system as needs appear.
+- Revisit when: TODO(Pranav)
+
 ## Speed budgets for checks and agent instructions
 - Date: 2026-12-12
 - Why: checks, CI and agent docs only ever grow, and each addition slows
@@ -39,13 +48,21 @@ Newest first.
 
 ## Build our own version control (SourceControl)
 - Date: TODO
-- Why: TODO(Pranav)
+- Why (Pranav, 2026-12-12: "read its AGENTS.md"): built for AI agents first,
+  with many agents and people working in one repository at once; public
+  repositories can hold private work, encrypted before it leaves the machine;
+  every change records the person, agent and model; business controls and
+  test-integrity checks agents cannot bypass; and game-sized data (huge
+  files, at least 1 TB per repository). Details: SourceControl's
+  [README](https://github.com/ROMAGroup/SourceControl/blob/main/README.md)
+  and [BUILD.md](https://github.com/ROMAGroup/SourceControl/blob/main/BUILD.md).
 - Alternatives considered: Git, Perforce, Plastic/Unity VCS
 - Revisit when: TODO
 
 ## Build a custom engine instead of Unity or Unreal
 - Date: TODO
-- Why: TODO(Pranav)
+- Why: ROMA wants the best engine there is. Unity, Unreal 5 and Godot are
+  too limiting for that; we want a revolutionary engine. (Pranav, 2026-12-12)
 - Alternatives considered: Unity, Unreal, Godot
 - Revisit when: TODO
 

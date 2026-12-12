@@ -3,6 +3,16 @@
 Each big decision gets an entry: what, why, and when to revisit it.
 Newest first.
 
+## Agents self-merge their own PRs in About
+- Date: 2026-12-12
+- Why: About is short org docs that change often; waiting on Pranav to
+  confirm each merge stalled the work. Agents self-review against `main`,
+  squash-merge once CI is green and delete the branch. Rule in
+  [AGENTS.md](AGENTS.md). Applies to About only.
+- Alternatives considered: keep human approval for every merge.
+- Revisit when: a self-merged change to About causes a problem, or more
+  people start editing it.
+
 ## Delete the DevelopmentPlatform repo
 - Date: 2026-12-11
 - Why: it was empty and had no job of its own. The dev environment, build

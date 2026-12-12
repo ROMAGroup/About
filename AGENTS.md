@@ -5,7 +5,8 @@ Read this before working in any ROMA repo. Keep this file to one page.
 ## What ROMA is
 ROMA is an extremely high quality game development studio based in Texas.
 The team is unpaid. We are building our own game development system first
-(only for ROMA), then games with it, up to the largest size. No game work yet.
+(only for ROMA), then games with it, up to the largest size. No real game
+yet; a practice game, Driftlight, tests the system ([decisions.md](decisions.md)).
 Details: [company.md](company.md), [game.md](game.md).
 
 ## Current priorities (in order)

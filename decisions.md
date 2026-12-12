@@ -3,6 +3,25 @@
 Each big decision gets an entry: what, why, and when to revisit it.
 Newest first.
 
+## First game: Driftlight, a practice game with its own small engine
+- Date: 2026-12-12
+- What: start ROMA's first game repo now, before the system is finished.
+  A 2D, skill-based fighting game on an arena of blocks players dig and
+  build mid-fight (working title Driftlight). It uses its own small 2D
+  engine in its repo, no third-party game engine. Original design, names
+  and art.
+- Why: the tooling was far ahead of any game, and nothing real exercised
+  it. This game is built to production quality so agents and the tools
+  (handbook, AgentEvals, Dashboard, SourceControl) learn and improve before
+  the real game. Its first CI run already found that Dashboard's
+  report-action never worked. 2D keeps the engine small; ROMA's real engine
+  comes later, built with SourceControl.
+- Alternatives considered: wait for the engine and system (no real test of
+  the tools); Bevy, Godot or another engine (against the custom-engine
+  decision below); macroquad behind a thin layer (still not our own).
+- Revisit when: the first playable slice has been playtested, or the real
+  engine repo starts.
+
 ## Studio governance in Dashboard: positions, bodies, motions, regulations
 - Date: 2026-12-12
 - What: Dashboard gets Positions (seats held for a term that add

@@ -8,7 +8,8 @@ own game development system, then we use it to make our games. (Studio lead,
 ## Stage
 - Location: Texas, USA
 - Team: unpaid volunteers
-- Now: building the system. No game work yet.
+- Now: building the system. A practice game, Driftlight, exercises it
+  ([decisions.md](decisions.md)); no real game work yet.
 - Tech: custom engine, not yet started (see [decisions.md](decisions.md))
 
 ## The system

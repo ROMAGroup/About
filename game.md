@@ -24,4 +24,6 @@ TODO
 - TODO
 
 ## Status
-Idea stage. No prototype yet.
+Ideas exist but are private, so they are not written in any repo (Pranav,
+2026-12-12). Agents work without them; don't ask. No prototype yet: games
+come after the system ([company.md](company.md)).

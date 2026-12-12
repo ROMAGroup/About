@@ -8,6 +8,5 @@
 
 ## Who decides
 <!-- TODO(Pranav): who has the final say on what. Example below. -->
-- Game design: TODO
-- Engine and tech: TODO
-- Everything else: TODO
+Pranav decides everything for now (2026-12-12). Systems must still be built
+for many people, because the team will grow.

@@ -35,6 +35,11 @@ Newest first.
   and has no veto; one vote per Person; Regulations are visible to the
   whole studio, Motions too unless marked for the Body only; terms are
   optional per Position and flagged 14 days before they end.
+- Added 2026-12-12 (studio lead): any Body may adopt Regulations by its
+  own rule (default two thirds) to bind itself and the Bodies below it;
+  Bodies form a hierarchy under the Board, and a higher Body's Regulation
+  wins over a lower one's. The Board's own Regulations weigh consumer and
+  shareholder interests.
 - Why: the studio needs a written, auditable way to fill seats and make
   rules, and access should follow the seat, not the person.
 - Alternatives considered: more roles (no terms, no history, no votes);

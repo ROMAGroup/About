@@ -44,6 +44,10 @@ Not a priority now: the engine, the Website. (Studio lead, 2026-12-12)
   per PR, squash only, required checks green, no `TODO(<owner>)` filled
   with a guess, and a repo's own extra steps before merging (such as
   SourceControl's red-team review).
+- **Large PRs wait for the independent AI reviewer** (300+ changed lines):
+  they merge only after a separate reviewer agent records a pass and the
+  `review-gate` check is green. Smaller PRs self-merge as above. All review
+  is done by AI agents; no person reviews or approves (2026-12-12).
 <!-- TODO(lead): add any other non-negotiables. -->
 
 ## Where things are

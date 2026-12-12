@@ -14,11 +14,11 @@ Details: [company.md](company.md), [game.md](game.md).
 1. Lock the game concept.
 2. Minimum engine features needed for a first playable prototype.
 3. Everything else (tooling, dashboards) only when it unblocks 1 or 2. -->
-1. TODO
-2. TODO
-3. TODO
+1. SourceControl
+2. Dashboard
+3. AgentEvals
 
-Not a priority now: the Website.
+Not a priority now: the engine, the Website. (Pranav, 2026-12-12)
 
 ## Hard rules
 - Do not add scope that no listed priority needs. If unsure, ask.

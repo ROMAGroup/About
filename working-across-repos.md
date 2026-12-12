@@ -26,7 +26,7 @@ a JSON shape, a command-line tool, an HTTP endpoint.
 - Put a change in the repo that owns the idea. If unsure, check the purposes
   in [repos.md](repos.md).
 - Do not copy code between repos. If two repos need the same logic, ask
-  Pranav before creating anything shared.
+  the studio lead before creating anything shared.
 - If a task needs changes in several repos, split it into one pull request
   per repo.
 
@@ -59,7 +59,8 @@ before it merges.
 - Any interface you changed is updated in `INTERFACES.md` with a new version.
 - Affected repos are named in the pull request and have an issue.
 
-## Decided by Pranav
-<!-- TODO(Pranav) -->
-- Who approves breaking changes for each repo: TODO (default: Pranav)
+## Open decisions
+<!-- TODO(lead) -->
+- Who approves breaking changes for each repo: TODO (default: the studio
+  lead)
 - Whether shared code ever gets its own repo: TODO (default: no)

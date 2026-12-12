@@ -10,14 +10,14 @@ How agents work across them: [working-across-repos.md](working-across-repos.md).
 | [Dashboard](https://github.com/ROMAGroup/Dashboard) | Internal studio app (ours only): people enter data, and everyone sees all of it combined in one view. The repo holds the app and its server code; the live server, its data and its config run elsewhere and are never in the repo. | Working app: web + server, CI and release builds |
 | [AgentEvals](https://github.com/ROMAGroup/AgentEvals) | Measures how well AI agents make games; catches regressions. | Working first version, no real results yet |
 | [SourceControl](https://github.com/ROMAGroup/SourceControl) | Our own version control system. Proprietary. | First version in Rust, with CI, security audit and red-team tests |
-| [Website](https://github.com/ROMAGroup/Website) | TODO(Pranav): one line on what this site is for. Not a priority now. | Empty |
+| [Website](https://github.com/ROMAGroup/Website) | TODO(lead): one line on what this site is for. Not a priority now. | Empty |
 
 The game engine and game repos do not exist yet.
 
 ## Who owns what
-<!-- TODO(Pranav): name an owner per repo. The owner approves breaking changes
+<!-- TODO(lead): name an owner per repo. The owner approves breaking changes
      to that repo's interfaces (see working-across-repos.md). -->
-Until owners are set, Pranav owns every repo.
+Until owners are set, the studio lead ([team.md](team.md)) owns every repo.
 
 ## Linking a repo to About
 Each repo has its own short `AGENTS.md` that says what it does and points

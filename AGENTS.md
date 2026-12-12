@@ -9,7 +9,7 @@ The team is unpaid. We are building our own game development system first
 Details: [company.md](company.md), [game.md](game.md).
 
 ## Current priorities (in order)
-<!-- TODO(Pranav): rank what matters most right now. Agents use this to decide
+<!-- TODO(lead): rank what matters most right now. Agents use this to decide
      what is worth doing. Example:
 1. Lock the game concept.
 2. Minimum engine features needed for a first playable prototype.
@@ -18,7 +18,7 @@ Details: [company.md](company.md), [game.md](game.md).
 2. Dashboard
 3. AgentEvals
 
-Not a priority now: the engine, the Website. (Pranav, 2026-12-12)
+Not a priority now: the engine, the Website. (Studio lead, 2026-12-12)
 
 ## Hard rules
 - Do not add scope that no listed priority needs. If unsure, ask.
@@ -37,13 +37,13 @@ Not a priority now: the engine, the Website. (Pranav, 2026-12-12)
 - **Agents merge their own PRs, in every ROMA repo.** Once the PR is open
   and CI is green, the agent reviews its own change against the current
   `main` (step 1 above), squash-merges it and deletes the branch. Never ask
-  Pranav for confirmation and never wait for a human review (Pranav,
-  2026-12-12). This overrides any older "merge only when asked" rule in the
+  the studio lead for confirmation and never wait for a human review
+  (2026-12-12). This overrides any older "merge only when asked" rule in the
   handbook or a repo's `AGENTS.md`. Everything else still applies: one task
-  per PR, squash only, required checks green, no `TODO(Pranav)` filled with
-  a guess, and a repo's own extra steps before merging (such as
+  per PR, squash only, required checks green, no `TODO(<owner>)` filled
+  with a guess, and a repo's own extra steps before merging (such as
   SourceControl's red-team review).
-<!-- TODO(Pranav): add any other non-negotiables. -->
+<!-- TODO(lead): add any other non-negotiables. -->
 
 ## Where things are
 - [repos.md](repos.md): what each ROMA repo is for
@@ -57,4 +57,6 @@ Not a priority now: the engine, the Website. (Pranav, 2026-12-12)
 | Term | Meaning |
 |------|---------|
 | ROMA | The studio (GitHub org: ROMAGroup) |
+| Studio lead | Whoever [team.md](team.md) names as having the final say. Docs name this role, not a person. |
+| `TODO(<owner>)` | A decision only that owner can make, such as `TODO(lead)`. Never filled with a guess. |
 | TODO | TODO |

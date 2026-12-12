@@ -2,7 +2,7 @@
 
 ## Mission
 ROMA is an extremely high quality game development studio. First we build our
-own game development system, then we use it to make our games. (Pranav,
+own game development system, then we use it to make our games. (Studio lead,
 2026-12-12)
 
 ## Stage
@@ -21,7 +21,7 @@ own game development system, then we use it to make our games. (Pranav,
   Redemption 2 or GTA VI). It is proven on games of several sizes.
 
 ## What we optimize for right now
-<!-- TODO(Pranav): e.g. "ship a playable prototype", not "build perfect tools". -->
+<!-- TODO(lead): e.g. "ship a playable prototype", not "build perfect tools". -->
 TODO
 
 ## Long term

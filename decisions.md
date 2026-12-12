@@ -3,6 +3,14 @@
 Each big decision gets an entry: what, why, and when to revisit it.
 Newest first.
 
+## Delete the DevelopmentPlatform repo
+- Date: 2026-12-11
+- Why: it was empty and had no job of its own. The dev environment, build
+  state and parallel agents are SourceControl's (BUILD.md sections 1, 5, 7);
+  build health is Dashboard's; agent quality is AgentEvals'.
+- Alternatives considered: archive it; reuse it as the engine repo.
+- Revisit when: a need appears that no existing repo covers.
+
 ## Build our own version control (SourceControl)
 - Date: TODO
 - Why: TODO(Pranav)

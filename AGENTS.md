@@ -60,4 +60,3 @@ Not a priority now: the engine, the Website. (Studio lead, 2026-12-12)
 | ROMA | The studio (GitHub org: ROMAGroup) |
 | Studio lead | Whoever [team.md](team.md) names as having the final say. Docs name this role, not a person. |
 | `TODO(<owner>)` | A decision only that owner can make, such as `TODO(lead)`. Never filled with a guess. |
-| TODO | TODO |

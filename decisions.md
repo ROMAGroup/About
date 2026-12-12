@@ -3,6 +3,26 @@
 Each big decision gets an entry: what, why, and when to revisit it.
 Newest first.
 
+## Studio governance in Dashboard: positions, bodies, motions, regulations
+- Date: 2026-12-12
+- What: Dashboard gets Positions (seats held for a term that add
+  permissions), Bodies such as the Board (members are seat holders),
+  Motions with open votes, and versioned Regulations that change only by a
+  passed Motion. Meanings in [org-model.md](org-model.md). Defaults the
+  studio lead accepted: the studio lead fills a new Board's first seats
+  directly, then seats change only by Motion; quorum is half the members;
+  ordinary Motions pass by a simple majority of votes cast, Regulations
+  and removals need two thirds; the studio lead breaks ties on the Board
+  and has no veto; one vote per Person; Regulations are visible to the
+  whole studio, Motions too unless marked for the Body only; terms are
+  optional per Position and flagged 14 days before they end.
+- Why: the studio needs a written, auditable way to fill seats and make
+  rules, and access should follow the seat, not the person.
+- Alternatives considered: more roles (no terms, no history, no votes);
+  decisions in documents outside Dashboard (no link to who may do what).
+- Revisit when: the first Board has used it for a few Motions, or a rule
+  above blocks a real decision.
+
 ## Build the game development system before the games
 - Date: 2026-12-12 (recorded)
 - Why: to make extremely high quality games, up to the largest size, ROMA

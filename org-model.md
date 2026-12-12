@@ -1,7 +1,7 @@
 # Org model
 
-What ROMA's systems mean by person, agent, team, role, permission, repository,
-project and visibility, how they connect, and which repo holds each today.
+What ROMA's systems mean by person, agent, team, role, permission, position,
+body, motion, regulation, repository, project and visibility, how they connect, and which repo holds each today.
 Every ROMA repo that stores or shows these uses these names and meanings.
 How to code them: the Handbook's
 [data-models.md](https://github.com/ROMAGroup/DevelopmentHandbook/blob/main/standards/data-models.md).
@@ -10,7 +10,12 @@ How to code them: the Handbook's
 ```
 ROMA (one organization, not modelled in code)
  ├─ Person ── has one Role ── Role grants Permissions
- │    └─ belongs to Teams (as lead or member)
+ │    ├─ belongs to Teams (as lead or member)
+ │    └─ holds Positions (for a term) ── Position grants Permissions
+ ├─ Body ── its members are the holders of its Positions
+ │    └─ Motion ── Votes, one per member ── a passed Motion can
+ │         appoint or remove a holder, or adopt, amend or repeal a Regulation
+ ├─ Regulation ── numbered rule, every version kept
  ├─ Agent ── acts for one Person, runs one model
  ├─ Team ── groups People; can own private entries and Projects
  └─ Repository ── tracked by a Project (Dashboard software health)
@@ -25,6 +30,10 @@ ROMA (one organization, not modelled in code)
 | **Team** | A group of People. Kind is `team`, `role` (a job group, for example "Artists") or `project`. | Name, kind, members each `lead` or `member`. | Dashboard `teams`, `team_members` |
 | **Role** | A named set of Permissions given to a Person. Built in: `admin` (everything), `member`, `viewer`; admins add more. Not the same as a Team of kind `role`. | Key, name, permission list. | Dashboard `roles`; planned in SourceControl (BUILD.md §10) |
 | **Permission** | One thing a Role allows, as a key `<area>.<action>`, for example `entries.edit`. Each system owns its own list; keys mean nothing outside it. | Key, label, what it allows. | Dashboard `auth::PERMISSIONS`; planned in SourceControl |
+| **Position** | A named seat a Person holds for a term, for example Studio lead, Art director or Board member. Can belong to one Body. A Person's permissions are their Role's plus those of every Position they hold now; a Position only adds, never removes. | Key, name, seats (how many holders at once), granted Permissions, optional Body, optional term length; each holder with start, end and how they got it (a Motion or a direct appointment). | Planned in Dashboard |
+| **Body** | A group that decides together, for example the Board. Its members are the current holders of its Positions: one vote per Person, however many seats they hold. Not a Team: a Team groups work, a Body decides. | Name, kind (`board`, `council`, `committee`), default voting rule (quorum and threshold). | Planned in Dashboard |
+| **Motion** | A proposal a Body votes on within a window. Kinds: `general` (a recorded decision), `appoint`, `remove`, `adopt`, `amend`, `repeal`. The Body's rule is copied onto it when voting opens. Votes are open (who voted how is visible) and are `yes`, `no` or `abstain`. | Body, title, text, kind, what it changes, proposer, window, rule, status, result, votes. | Planned in Dashboard |
+| **Regulation** | One of the studio's own written rules or policies, numbered `R-1`, `R-2`, ... Changes only through a passed Motion; every version is kept. Technical and product decisions stay in [decisions.md](decisions.md). | Number, title, in force or repealed; each version with its text, the Motion that adopted it and the date it took effect. | Planned in Dashboard |
 | **Repository** | Where code lives. Today `github.com/ROMAGroup/<Name>`; see [repos.md](repos.md). | Name, owner (see repos.md). | GitHub; later SourceControl |
 | **Project** | A piece of software whose health is tracked, linked to one Repository. | Slug, name, repository, visibility, optional owning Team. | Dashboard `projects` |
 | **Commit, CI run** | What a Project's checks reported for one commit. | Commit id, check, conclusion, time. | Dashboard `commits`, `runs` |
@@ -51,7 +60,14 @@ onto the other.
 - A Person is named across repos by their GitHub login. Emails stay inside
   the system that holds them. (Studio lead, 2026-12-02)
 - Dashboard holds the studio's people directory. (Studio lead, 2026-12-02)
-- Check Permissions, never Role names or Team kinds.
+- Check Permissions, never Role names, Position keys or Team kinds.
+- Votes, results and terms are never deleted or rewritten: a mistake is
+  fixed by another Motion. A passed Motion's effect is applied together
+  with its result, never half. (Studio lead, 2026-12-12)
+- A Position may grant only Permissions its creator holds. A passed Motion
+  may appoint to a Position whatever it grants, except the permission to
+  manage people and roles, which only a Position an admin made can carry.
+  (Studio lead, 2026-12-12)
 - Agents get their own permissions, separate from the Person who started them.
 - No repo exchanges org data with another today, so there is no
   `INTERFACES.md` entry for it. When a second repo needs it, Dashboard

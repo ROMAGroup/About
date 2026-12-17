@@ -3,6 +3,26 @@
 Each big decision gets an entry: what, why, and when to revisit it.
 Newest first.
 
+## SourceControl's UI: our own engine, scui, CPU first and GPU when needed
+- Date: 2026-12-17
+- What: SourceControl's screens use scui, ROMA's own UI engine in
+  SourceControl's `ui/`, not GPUI. It draws on the CPU by default, redraws
+  only what changed, and moves to the GPU only on a machine with a real GPU
+  and enough memory when frames get slow. Details and budgets:
+  SourceControl's docs/ui/engine.md.
+- Why: the studio lead asked for a UI that works better than GPUI and does
+  not lean on the GPU, so weaker and low-memory computers run it well.
+  Reading GPUI's code showed it redraws every frame, has no CPU path on
+  Linux and never frees its glyph memory. On the same screen in the cloud
+  (no GPU), the prototype opened in 58 ms against 183 ms, idled at 33 MB
+  against 154 MB, 1 thread against 32 and no wakeups against 66 a second,
+  and scrolled at 1.8 ms of CPU per frame against 15.3 ms.
+- Alternatives considered: GPUI as is (measured above: heavy when idle,
+  no CPU path on Linux). No other toolkit was measured.
+- Revisit when: real-GPU, Windows and macOS numbers are measured, or if
+  accessibility and complex text input (which GPUI already has) cost more
+  to build than they save.
+
 ## Large PRs wait for an independent AI review before merge
 - Date: 2026-12-12
 - What: a PR of 300+ changed lines merges only after an independent AI

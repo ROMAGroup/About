@@ -3,6 +3,19 @@
 Each big decision gets an entry: what, why, and when to revisit it.
 Newest first.
 
+## Small PRs wait for review too
+- Date: 2026-12-18
+- What: every PR, any size, merges only after an independent AI reviewer
+  passes its head (the `review-gate` check). Before, PRs under 300 changed
+  lines self-merged. An AgentEvals PR that only adds review records is the
+  review itself and needs none. Rule: the handbook's
+  standards/review-before-merge.md.
+- Why: small PRs merged before their review finished, and one shipped a
+  regression (Driftlight #21); a changes-requested verdict could not stop
+  them. The studio lead's answer: "Wait for review".
+- Alternatives considered: keep small PRs self-merging (the case above).
+- Revisit when: the review queue keeps small PRs waiting more than a day.
+
 ## Languages and UI stack: Rust first, no Python in core tools, Flutter for SourceControl's UI
 - Date: 2026-12-18
 - What (studio lead): AgentEvals moves fully from Python to Rust, so it

@@ -3,8 +3,28 @@
 Each big decision gets an entry: what, why, and when to revisit it.
 Newest first.
 
+## Languages and UI stack: Rust first, no Python in core tools, Flutter for SourceControl's UI
+- Date: 2026-12-18
+- What (studio lead): AgentEvals moves fully from Python to Rust, so it
+  starts and runs as close to instantly as possible. SourceControl and
+  Dashboard ban Python. Dashboard's UI stays TypeScript. SourceControl's UI
+  is Dart, compiled ahead of time, with Flutter; it replaces the scui plan
+  below, whose code stays in the repo but gets no new work. Both UIs must
+  be watchable, simulatable, operable, runnable, readable and parseable by
+  bots and AI agents. How: the handbook's standards; the order of work:
+  its improvement/stack-plan.md.
+- Why: speed for tools run thousands of times a day (the Python harness
+  takes about 81 ms just to start; Rust takes about 1 ms), one fast compiled
+  language across the core tools, and screens agents can use as fully as
+  people.
+- Alternatives considered: keep the Python harness; keep scui, ROMA's own
+  Rust UI engine (no accessibility tree or text input yet).
+- Revisit when: a port cannot match the Python harness's results, or
+  Flutter cannot meet scui's speed and memory budgets on weak machines.
+
 ## SourceControl's UI: our own engine, scui, CPU first and GPU when needed
-- Date: 2026-12-17
+- Date: 2026-12-17. Replaced 2026-12-18 by Flutter (entry above); kept for
+  the record.
 - What: SourceControl's screens use scui, ROMA's own UI engine in
   SourceControl's `ui/`, not GPUI. It draws on the CPU by default, redraws
   only what changed, and moves to the GPU only on a machine with a real GPU

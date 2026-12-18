@@ -56,6 +56,7 @@ Not a priority now: the engine, the Website. (Studio lead, 2026-12-12)
 - [team.md](team.md): who does what, who decides
 - [org-model.md](org-model.md): what person, team, role, permission, repo and project mean, and how they connect
 - [decisions.md](decisions.md): major decisions and their reasons
+- [architecture.md](architecture.md): general ideas for how ROMA software is shaped
 
 ## Glossary
 <!-- Move to glossary.md once this passes ~10 terms. -->

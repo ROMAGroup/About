@@ -3,6 +3,24 @@
 Each big decision gets an entry: what, why, and when to revisit it.
 Newest first.
 
+## SourceControl keeps Flutter with a higher memory budget
+- Date: 2026-12-19
+- What: the studio lead chose "Keep Flutter", with an idle memory budget
+  of about 280 MB instead of scui's 64 MB. The agents also raised the idle
+  thread budget from 4 to 70, because an empty Flutter app already uses 27
+  threads; that part was not the studio lead's decision. First frame, idle
+  CPU and speed keep scui's numbers. Details: SourceControl's
+  docs/ui/engine.md.
+- Why: the Flutter screen used 239 to 261 MB and 64 to 65 threads on the
+  studio lead's PC (2026-12-18, release build), and an empty Flutter app alone
+  idles at 263 MB in a cloud test (2026-12-19), so no trimming of the app
+  reaches 64 MB. This is the "revisit" case of the 2026-12-18 stack entry.
+- Alternatives considered: go back to scui (33 MB idle, but text shaping,
+  accessibility and agent hooks still to build); measure an empty Flutter
+  app on the PC first.
+- Revisit when: Flutter's idle memory passes 280 MB, or a weak machine the
+  studio wants to support can't run it.
+
 ## Small PRs wait for review too
 - Date: 2026-12-18
 - What: every PR, any size, merges only after an independent AI reviewer
@@ -33,7 +51,8 @@ Newest first.
 - Alternatives considered: keep the Python harness; keep scui, ROMA's own
   Rust UI engine (no accessibility tree or text input yet).
 - Revisit when: a port cannot match the Python harness's results, or
-  Flutter cannot meet scui's speed and memory budgets on weak machines.
+  Flutter cannot meet scui's speed and memory budgets on weak machines
+  (memory revisited 2026-12-19, entry above).
 
 ## SourceControl's UI: our own engine, scui, CPU first and GPU when needed
 - Date: 2026-12-17. Replaced 2026-12-18 by Flutter (entry above); kept for

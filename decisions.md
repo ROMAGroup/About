@@ -5,12 +5,14 @@ Newest first.
 
 ## SourceControl keeps Flutter with a higher memory budget
 - Date: 2026-12-19
-- What (studio lead): "Keep Flutter". SourceControl's Flutter UI gets its
-  own budgets: idle memory under about 280 MB and 70 idle threads, instead
-  of scui's 64 MB and 4. First frame, idle CPU and speed keep scui's
-  numbers. Details: SourceControl's docs/ui/engine.md.
-- Why: the Flutter screen used about 240 MB and 64 threads on the studio
-  lead's PC (2026-12-18, release build), and an empty Flutter app alone
+- What: the studio lead chose "Keep Flutter", with an idle memory budget
+  of about 280 MB instead of scui's 64 MB. The agents also raised the idle
+  thread budget from 4 to 70, because an empty Flutter app already uses 27
+  threads; that part was not the studio lead's decision. First frame, idle
+  CPU and speed keep scui's numbers. Details: SourceControl's
+  docs/ui/engine.md.
+- Why: the Flutter screen used 239 to 261 MB and 64 to 65 threads on the
+  studio lead's PC (2026-12-18, release build), and an empty Flutter app alone
   idles at 263 MB in a cloud test (2026-12-19), so no trimming of the app
   reaches 64 MB. This is the "revisit" case of the 2026-12-18 stack entry.
 - Alternatives considered: go back to scui (33 MB idle, but text shaping,

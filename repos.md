@@ -1,6 +1,6 @@
 # Repos
 
-Nine repos (plus `.github` for org settings). Each one is a standalone project with one job.
+Ten repos (plus `.github` for org settings). Each one is a standalone project with one job.
 How agents work across them: [working-across-repos.md](working-across-repos.md).
 
 | Repo | Purpose (short) | Status |
@@ -13,6 +13,7 @@ How agents work across them: [working-across-repos.md](working-across-repos.md).
 | [Driftlight](https://github.com/ROMAGroup/Driftlight) | ROMA's first game (working title): a 2D dig-and-build fighter with its own small engine, built to production quality so the studio's tools and agents learn from it. Owner: the studio lead. | Rules for the first playable slice; no window yet |
 | [Rivet](https://github.com/ROMAGroup/Rivet) | ROMA's engineering intelligence GitHub App (RivetGA): evidence-backed answers on what a change touches, what to validate and why something failed. Proprietary. | Milestone 1 in Rust; not hosted yet |
 | [RivetWebsite](https://github.com/ROMAGroup/RivetWebsite) | The public website for Rivet. Proprietary. | Repo set up; no site yet |
+| [JunkMaxxer](https://github.com/ROMAGroup/JunkMaxxer) | `jm`, one Go program that gets the most out of low-spec machines for AI agents that run, build and test code. BSD 3-Clause. | Working tool with tests and proofs; not yet run on real low-spec hardware |
 | [Website](https://github.com/ROMAGroup/Website) | TODO(lead): one line on what this site is for. Not a priority now. | Empty |
 
 The engine repo does not exist yet. Driftlight carries its own small engine until then.

@@ -3,6 +3,21 @@
 Each big decision gets an entry: what, why, and when to revisit it.
 Newest first.
 
+## The coding agent reviews and merges its own PRs
+- Date: 2026-12-21
+- What: the session that wrote a PR runs its review, with a subagent that
+  starts fresh and tries to break it, records the verdict and squash-merges.
+  Before, a separate session had to pass it. Every PR still needs a recorded
+  pass on its head and green checks; the record says which kind of review it
+  was, and an author can't clear another session's changes-requested without
+  changing the code. Rule: the handbook's standards/review-before-merge.md.
+- Why: the studio lead asked for it: "make it where the coding agent itself
+  can run the reviews and merges and squash merges and PRs and all".
+- Alternatives considered: keep the separate session (more independent, but
+  every PR waits for one to start); drop the review (it sent 7 of the 8
+  Rivet PRs from #28 to #35 back over real defects).
+- Revisit when: defects found after merge rise for same-session reviews.
+
 ## SourceControl keeps Flutter with a higher memory budget
 - Date: 2026-12-19
 - What: the studio lead chose "Keep Flutter", with an idle memory budget
@@ -22,7 +37,7 @@ Newest first.
   studio wants to support can't run it.
 
 ## Small PRs wait for review too
-- Date: 2026-12-18
+- Date: 2026-12-18. Who reviews: replaced 2026-12-21 (entry above).
 - What: every PR, any size, merges only after an independent AI reviewer
   passes its head (the `review-gate` check). Before, PRs under 300 changed
   lines self-merged. An AgentEvals PR that only adds review records is the

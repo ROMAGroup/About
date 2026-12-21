@@ -34,6 +34,8 @@ Not a priority now: the engine, the Website. (Studio lead, 2026-12-12)
   1. Before merging, review the branch's changes and the current `main`.
      Fix any conflicts, failing checks or other problems first.
   2. Always use "Squash and merge". Never a regular merge or a rebase merge.
+     Agents merge only with the handbook's `tools/merge_pr.py`, which
+     refuses unless every check and the review passed on an up-to-date branch.
   3. Delete the feature branch after it merges.
 - **Agents merge their own PRs, in every ROMA repo.** Once the PR is open
   and CI is green, the agent reviews its own change against the current
@@ -44,10 +46,11 @@ Not a priority now: the engine, the Website. (Studio lead, 2026-12-12)
   per PR, squash only, required checks green, no `TODO(<owner>)` filled
   with a guess, and a repo's own extra steps before merging (such as
   SourceControl's red-team review).
-- **Every PR waits for the independent AI reviewer**, any size: it merges
-  only after a separate reviewer agent records a pass for its head and the
-  `review-gate` check is green (2026-12-18; 300+ lines only before). All
-  review is done by AI agents; no person reviews or approves (2026-12-12).
+- **Every PR needs a recorded AI review of its head**, any size, and a green
+  `review-gate`. The agent that wrote the PR runs the review itself with a
+  fresh subagent, and the record says so (studio lead, 2026-12-21; a
+  separate session before). No person reviews or approves (2026-12-12).
+
 <!-- TODO(lead): add any other non-negotiables. -->
 
 ## Where things are

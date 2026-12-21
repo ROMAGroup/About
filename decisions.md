@@ -37,7 +37,7 @@ Newest first.
   studio wants to support can't run it.
 
 ## Small PRs wait for review too
-- Date: 2026-12-18
+- Date: 2026-12-18. Who reviews: replaced 2026-12-21 (entry above).
 - What: every PR, any size, merges only after an independent AI reviewer
   passes its head (the `review-gate` check). Before, PRs under 300 changed
   lines self-merged. An AgentEvals PR that only adds review records is the

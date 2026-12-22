@@ -27,8 +27,6 @@ a JSON shape, a command-line tool, an HTTP endpoint.
   in [repos.md](repos.md).
 - Do not copy code between repos. If two repos need the same logic, ask
   the studio lead before creating anything shared.
-- If a task needs changes in several repos, split it into one pull request
-  per repo.
 
 ## 4. When your change affects another repo
 1. Stop. Do not quietly edit the other repo to make yours work.
@@ -42,22 +40,11 @@ a JSON shape, a command-line tool, an HTTP endpoint.
 A breaking change (old version stops working) needs the owner's approval
 before it merges.
 
-## 5. Parallel work
-- One task = one branch = one pull request, in one repo.
-- Agents working in parallel each take a different repo, or different files
-  in the same repo. Never two agents on the same branch.
-- For work spanning repos, order it: the producing repo first, then readers.
-  Readers can work in parallel against the documented interface and a sample
-  file, without waiting for the producer to merge.
-- Link the pull requests to each other, and give them the same label in the
-  title, for example `[cross-repo: asset-format]`.
-- Before starting, check open pull requests in the repo so you don't redo or
-  collide with someone else's work.
-
-## 6. Before you finish
-- Your repo still builds and tests on its own.
-- Any interface you changed is updated in `INTERFACES.md` with a new version.
-- Affected repos are named in the pull request and have an issue.
+## 5. Order
+- One pull request per repo. The producing repo goes first, then readers, who
+  can already work against the documented interface and a sample file.
+- Link the pull requests to each other and give their titles the same label,
+  for example `[cross-repo: asset-format]`.
 
 ## Open decisions
 <!-- TODO(lead) -->

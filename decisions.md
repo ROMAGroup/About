@@ -11,7 +11,7 @@ Newest first.
   `harness tuneup`, the process the handbook's improvement/model-upgrade.md.
   The studio lead's decisions survive a rework; dropping one is proposed.
 - Why: the studio lead: instructions that "previously helped" an older model
-  are "now limiting" a stronger one. Measured the first time, agents read 27
+  are "now limiting" a stronger one. Measured the first time, agents read 29
   pages before starting any task.
 - Alternatives considered: rewrite by hand when somebody complains (nobody
   notices slow start-ups); keep everything (it only ever grows).

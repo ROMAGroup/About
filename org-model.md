@@ -35,7 +35,7 @@ ROMA (one organization, not modelled in code)
 | **Permission** | One thing a Role allows, as a key `<area>.<action>`, for example `entries.edit`. Each system owns its own list; keys mean nothing outside it. | Key, label, what it allows. | Dashboard `auth::PERMISSIONS`; planned in SourceControl |
 | **Position** | A named seat a Person holds for a term, for example Studio lead, Art director or Board member. Can belong to one Body. A Person's permissions are their Role's plus those of every Position they hold now; a Position only adds, never removes. | Key, name, seats (how many holders at once), granted Permissions, optional Body, optional term length; each holder with start, end and how they got it (a Motion or a direct appointment). | Dashboard `positions`, `position_terms` |
 | **Body** | A group that decides together, for example the Board. Its members are the current holders of its Positions: one vote per Person, however many seats they hold. Not a Team: a Team groups work, a Body decides. | Name, kind (`board`, `council`, `committee`), optional higher Body, default voting rule (quorum and threshold), its own rule for Regulations (threshold, two thirds unless the Body sets another). | Dashboard `bodies` |
-| **Motion** | A proposal a Body votes on within a window. Kinds: `general` (a recorded decision), `appoint`, `remove`, `adopt`, `amend`, `repeal`, `move` (put a Body under another). The Body's rule is copied onto it when voting opens. Votes are open (who voted how is visible) and are `yes`, `no` or `abstain`. | Body, title, text, kind, what it changes, proposer, window, rule, status, result, votes. | Dashboard `motions`, `votes` |
+| **Motion** | A proposal a Body votes on within a window. Kinds: `general` (a recorded decision), `appoint`, `remove`, `adopt`, `amend`, `repeal`, `move` (put a Body under another, or at the top). The Body's rule is copied onto it when voting opens. Votes are open (who voted how is visible) and are `yes`, `no` or `abstain`. | Body, title, text, kind, what it changes, proposer, window, rule, status, result, votes. | Dashboard `motions`, `votes` |
 | **Regulation** | One of the studio's own written rules or policies, numbered `R-1`, `R-2`, ... Made by one Body, following that Body's own rule for Regulations, and binding that Body and every Body below it. Changes only through a passed Motion; every version is kept. Technical and product decisions stay in [decisions.md](decisions.md). | Number, title, the Body that made it, in force or repealed; each version with its text, the Motion that adopted it and the date it took effect. | Dashboard `regulations`, `regulation_versions` |
 | **Repository** | Where code lives. Today `github.com/ROMAGroup/<Name>`; see [repos.md](repos.md). | Name, owner (see repos.md). | GitHub; later SourceControl |
 | **Project** | A piece of software whose health is tracked, linked to one Repository. | Slug, name, repository, visibility, optional owning Team. | Dashboard `projects` |
@@ -77,9 +77,10 @@ onto the other.
   made can carry. (Studio lead, 2026-12-12)
 - Once a Body has opened a Motion, the Bodies above it change only by a
   passed `move` Motion. A Body may move itself or a Body below it, but not
-  out from under a Body above it. A `move` needs the higher of the Body's
-  two thresholds (ordinary and Regulations), and while it is open the
-  place it leads to stays where it is. (Decided the same way, 2026-12-22)
+  out from under a Body above the one voting. A `move` needs the higher of
+  the Body's two thresholds (ordinary and Regulations). While it is open,
+  the place it leads to, and the Bodies above that, can't be moved
+  directly. (Decided the same way, 2026-12-22)
 - Any Body may adopt Regulations by its own rule. A Regulation binds the
   Body that made it and every Body below it; where two conflict, the higher
   Body's wins. A Body may amend or repeal its own Regulations and those of

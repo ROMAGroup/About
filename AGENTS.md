@@ -23,7 +23,7 @@ The studio lead's; the handbook has the rules that follow from them, and
 - Agents review and merge their own PRs, with a fresh subagent and a recorded
   pass on every PR; no person approves (2026-12-12, 2026-12-21).
 - Agents do browser steps in the studio lead's Chrome, and update and deploy
-  Rivet, without asking (2026-12-21). That settles who does it: a step that
+  Rivet, without asking (2026-12-21). Only the asking goes: a step that
   needs the studio lead's yes still does, and tests, review and the pipeline's
   own stops stay. Every PR gets Rivet's change passport.
 - Agent instructions are fitted to each new model: measured and reworked

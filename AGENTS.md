@@ -50,6 +50,10 @@ Not a priority now: the engine, the Website. (Studio lead, 2026-12-12)
   it is connected: never ask who should, never hand over manual steps. A
   step that needs the studio lead's yes still does (studio lead, 2026-12-21;
   handbook's `standards/where-work-runs.md`).
+- **Agents update Rivet and deploy it without asking the studio lead
+  first.** Tests, review and the deploy pipeline's own stops still apply,
+  and any other step that needs the studio lead's yes still does (studio
+  lead, 2026-12-21; handbook's `standards/deploys.md`).
 - **Every PR starts with Rivet's change passport**: what the change touches
   and which tests to run (handbook's `standards/rivet.md`).
 - **Every PR needs a recorded AI review of its head**, any size, and a green

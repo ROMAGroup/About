@@ -15,7 +15,8 @@ ROMA (one organization, not modelled in code)
  ├─ Body ── its members are the holders of its Positions
  │    ├─ may sit under one higher Body (the Board at the top)
  │    └─ Motion ── Votes, one per member ── a passed Motion can
- │         appoint or remove a holder, or adopt, amend or repeal a Regulation
+ │         appoint or remove a holder, adopt, amend or repeal a Regulation,
+ │         or move a Body
  ├─ Regulation ── numbered rule, every version kept; made by one Body,
  │    binds that Body and every Body below it
  ├─ Agent ── acts for one Person, runs one model
@@ -66,16 +67,19 @@ onto the other.
 - Votes, results and terms are never deleted or rewritten: a mistake is
   fixed by another Motion. A passed Motion's effect is applied together
   with its result, never half. (Studio lead, 2026-12-12)
-- A person may grant only Permissions their Role has. Permissions held
+- A Person may grant only Permissions their Role has. Permissions held
   through a Position can be used but not passed on, so they end with its
   term. (Decided by an improvement run the studio lead told to decide for
-  itself, 2026-12-22)
+  itself, 2026-12-22. Before, since 2026-12-12, a Position could grant any
+  Permission its creator held, a Position's included.)
 - A passed Motion may appoint to a Position whatever it grants, except the
   permission to manage people and roles, which only a Position an admin
   made can carry. (Studio lead, 2026-12-12)
 - Once a Body has opened a Motion, the Bodies above it change only by a
   passed `move` Motion. A Body may move itself or a Body below it, but not
-  out from under a Body above it. (Decided the same way, 2026-12-22)
+  out from under a Body above it. A `move` needs the higher of the Body's
+  two thresholds (ordinary and Regulations), and while it is open the
+  place it leads to stays where it is. (Decided the same way, 2026-12-22)
 - Any Body may adopt Regulations by its own rule. A Regulation binds the
   Body that made it and every Body below it; where two conflict, the higher
   Body's wins. A Body may amend or repeal its own Regulations and those of

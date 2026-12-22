@@ -24,13 +24,5 @@ The engine repo does not exist yet. Driftlight carries its own small engine unti
 Until owners are set, the studio lead ([team.md](team.md)) owns every repo.
 
 ## Linking a repo to About
-Each repo has its own short `AGENTS.md` that says what it does and points
-here, plus a `CLAUDE.md` containing `@AGENTS.md`:
-
-```markdown
-# <Repo name>
-<One paragraph: what this repo does.>
-
-Org context: read https://github.com/ROMAGroup/About/blob/main/AGENTS.md first.
-Cross-repo rules: https://github.com/ROMAGroup/About/blob/main/working-across-repos.md
-```
+Each repo has its own short `AGENTS.md`, from the handbook's
+[template](https://github.com/ROMAGroup/DevelopmentHandbook/blob/main/templates/AGENTS.md).

@@ -3,6 +3,20 @@
 Each big decision gets an entry: what, why, and when to revisit it.
 Newest first.
 
+## Agent instructions are refitted at every model upgrade
+- Date: 2026-12-22
+- What: whenever ROMA's agents move to another model, an agent measures them
+  on the current instructions, reworks those for the new model, measures again
+  and records it. A standing part of the system: the tool is AgentEvals'
+  `harness tuneup`, the process the handbook's improvement/model-upgrade.md.
+  The studio lead's decisions survive a rework; dropping one is proposed.
+- Why: the studio lead: instructions that "previously helped" an older model
+  are "now limiting" a stronger one. Measured the first time, agents read 29
+  pages before starting any task.
+- Alternatives considered: rewrite by hand when somebody complains (nobody
+  notices slow start-ups); keep everything (it only ever grows).
+- Revisit when: measurements stop showing any difference between versions.
+
 ## The coding agent reviews and merges its own PRs
 - Date: 2026-12-21
 - What: the session that wrote a PR runs its review, with a subagent that

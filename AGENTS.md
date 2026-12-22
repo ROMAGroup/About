@@ -46,6 +46,10 @@ Not a priority now: the engine, the Website. (Studio lead, 2026-12-12)
   per PR, squash only, required checks green, no `TODO(<owner>)` filled
   with a guess, and a repo's own extra steps before merging (such as
   SourceControl's red-team review).
+- **Agents do browser steps themselves, in the studio lead's Chrome** when
+  it is connected: never ask who should, never hand over manual steps. A
+  step that needs the studio lead's yes still does (studio lead, 2026-12-21;
+  handbook's `standards/where-work-runs.md`).
 - **Every PR starts with Rivet's change passport**: what the change touches
   and which tests to run (handbook's `standards/rivet.md`).
 - **Every PR needs a recorded AI review of its head**, any size, and a green
